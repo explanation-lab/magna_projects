@@ -1,0 +1,27 @@
+{
+  "study": "MAGNA-PILOT-2-NXV5",
+  "version": "magna-pilot2-1.1.3",
+  "exported_utc": "2026-12-09T19:19:00.666Z",
+  "source_zip_sha256": "8ba7ca539886af38c98e99db66b08b772de731dafbe9da7fa48be2e989ff3abe",
+  "people": 319,
+  "cases": 1276,
+  "ratings": 5104,
+  "care": {
+    "not_careless": 158,
+    "careless": 161
+  },
+  "orders": {
+    "damages_first": 179,
+    "causation_first": 140
+  },
+  "attention_failures": 5,
+  "failures_by_arm": {
+    "not_careless": 3,
+    "careless": 2
+  },
+  "comprehension_retries": {
+    "0": 303,
+    "1": 15,
+    "2": 1
+  }
+}

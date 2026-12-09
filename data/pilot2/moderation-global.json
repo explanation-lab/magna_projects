@@ -1,0 +1,14 @@
+{
+  "replicates": 10000,
+  "global": {
+    "statistic": 27.41135279061183,
+    "df": 12,
+    "p": 0.00673910054479475
+  },
+  "sensitivity_replicates": 5000,
+  "sensitivity_global": {
+    "statistic": 27.01701495064696,
+    "df": 12,
+    "p": 0.00768372957426224
+  }
+}
